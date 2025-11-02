@@ -1,0 +1,12 @@
+# Compiled binaries
+echo_server
+echo_client
+
+# Object files
+*.o
+*.obj
+
+# Build artifacts
+*.exe
+*.out
+*.app
